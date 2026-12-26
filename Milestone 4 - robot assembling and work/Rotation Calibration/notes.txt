@@ -1,0 +1,1 @@
+as we can see both rotations give approx. same overshoot, the motors stop when we rotate 90 degrees, however momentum overshoots the rotation so it continues, the degree when the motors stopped and final degree with overshoot appears in both results
