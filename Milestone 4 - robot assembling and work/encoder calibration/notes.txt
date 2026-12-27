@@ -1,0 +1,1 @@
+the robot estimated that we approx. moved 33.5cm as you can see in the video this estimation is correct with 0.2+- error bias.
