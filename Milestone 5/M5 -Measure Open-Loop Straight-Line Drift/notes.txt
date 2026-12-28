@@ -1,0 +1,22 @@
+as you can see the robot drift to the right which means that the left motor is stronger than the right one.
+Both motors were operating using the same PWM value (150).
+
+using the encoder measurements:
+Right motor: 427 ticks (145.60 mm).
+Left motor: 657 ticks (224.10 mm).
+Difference: 230 ticks.
+Distance difference: 78.50 mm.
+Wheel mismatch: 42.468%.
+
+also the motors were runig in coast mode so:
+Coasting measurements:
+Right motor: 13 additional ticks (4.43 mm).
+Left motor: 15 additional ticks (5.12 mm).
+Average additional distance after power removal: 4.77 mm.
+
+
+
+
+==============================================================================
+
+Each cell moves the robot 180mm as you can see from the video the robot stopped approx. at 18cm so this was successful but when doing 5 consecutive cells the robot severely drifts to the right.

@@ -1,0 +1,1 @@
+As you can see in the video the robot successfully estimated it's current position and heading, please note that the command should make the robot turn 90 degrees however I did not implement a braking system yet so the motors are on cost mode.
