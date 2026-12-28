@@ -1,0 +1,1 @@
+please note that not all runs are on the csv file, also gain 0.12 0.15 and 0.12 0.10 had no visible difference however w echoes 0.12 0.15

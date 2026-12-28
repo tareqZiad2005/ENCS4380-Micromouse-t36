@@ -1,0 +1,1 @@
+the right and left sensors have an avg bias of 2.5cm
