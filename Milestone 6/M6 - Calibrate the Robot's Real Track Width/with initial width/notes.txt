@@ -1,0 +1,28 @@
+### Track Width Calibration – Initial Width (93 mm)
+
+We started with a track width of **93 mm**, measured from the centre of the left wheel to the centre of the right wheel.
+
+We tested the robot's turning in both directions to see how accurate the 90° turns were.
+
+**Results:**
+
+**Clockwise (CW):**
+- 92.05°
+- 91.38°
+- 90.40°
+- 93.12°
+
+**Counterclockwise (CCW):**
+- 89.33°
+- 92.80°
+- 89.70°
+- 91.66°
+
+**Average results:**
+- CW average: 91.74°
+- CCW average: 90.87°
+- Overall average: 91.30°
+
+The robot was turning close to 90° in both directions, so the results were good.
+
+**Decision:** We kept the initial track width of **93 mm** because it gave us better 90° turning results.
