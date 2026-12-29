@@ -1,1 +1,2 @@
-the right and left sensors have an avg bias of 2.5cm
+the left sensor shows a consistent bias of 40mm
+the right sensor bias is 70mm.
